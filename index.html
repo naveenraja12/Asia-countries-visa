@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeVisa | Global Travel Guide</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🌍 GlobeVisa</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#checker">Visa Checker</a></li>
+                <li class="nav-item"><a class="nav-link" href="#countries">Countries</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="container text-center">
+        <span class="hero-tag">YOUR INTERNATIONAL TRAVEL GUIDE</span>
+        <h1>Explore The World With Confidence</h1>
+        <p>Check visa requirements and discover travel information between countries.</p>
+        <a href="#checker" class="btn main-btn">Check Visa Requirements →</a>
+    </div>
+</section>
+
+<!-- Visa Checker -->
+<section class="checker-section" id="checker">
+    <div class="container">
+        <div class="section-heading text-center">
+            <h2>Visa Eligibility Checker</h2>
+            <p>Select your nationality and destination country.</p>
+        </div>
+
+        <div class="checker-card mx-auto">
+            <div class="row g-3 align-items-end">
+
+                <div class="col-md-5">
+                    <label class="form-label">From Country</label>
+                    <select id="fromCountry" class="form-select">
+                        <option value="">Select your country</option>
+                    </select>
+                </div>
+
+                <div class="col-md-2 text-center swap-area">
+                    <button class="swap-btn" onclick="swapCountries()" title="Swap countries">⇄</button>
+                </div>
+
+                <div class="col-md-5">
+                    <label class="form-label">To Country</label>
+                    <select id="toCountry" class="form-select">
+                        <option value="">Select destination</option>
+                    </select>
+                </div>
+
+                <div class="col-12 text-center mt-4">
+                    <button class="btn main-btn check-btn" onclick="checkVisa()">
+                        Check Visa →
+                    </button>
+                </div>
+            </div>
+
+            <div id="visaResult"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Countries -->
+<section class="countries-section" id="countries">
+    <div class="container">
+        <div class="section-heading text-center">
+            <h2>Explore Countries</h2>
+            <p>Discover our eight featured countries.</p>
+        </div>
+
+        <div class="search-box mx-auto mb-4">
+            <input type="text" id="searchCountry"
+                class="form-control" placeholder="🔍 Search country...">
+        </div>
+
+        <div class="row g-4" id="countryList"></div>
+        <p id="noCountries" class="text-center mt-4" hidden>No countries found.</p>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about-section" id="about">
+    <div class="container text-center">
+        <h2>About GlobeVisa</h2>
+        <p>
+            GlobeVisa is a simple travel information platform designed
+            to help people explore visa requirements between selected countries.
+            It provides general guidance and links to official immigration websites.
+        </p>
+        <div class="stats mt-4">
+            <div><h3>8</h3><span>Countries</span></div>
+            <div><h3>56</h3><span>International Routes</span></div>
+            <div><h3>64</h3><span>Total Selections</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer text-center">
+    <div class="container">
+        <h5>🌍 GlobeVisa</h5>
+        <p>Explore the world. Travel with knowledge.</p>
+        <small>© 2026 GlobeVisa | Educational Project</small>
+        <p class="disclaimer">
+            Visa information may change. Always verify entry requirements
+            with official government authorities before travelling.
+        </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="gv.js"></script>
+</body>
+</html>
